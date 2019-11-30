@@ -1,6 +1,10 @@
 # Lehe tutvustus ja eesmärk
 Veebilehe eesmärgiks on informeerida lehe kasutajat sellest, kus saab Tartus mängida tennist, lauatennist, sulgpalli ja squashi. Kõik neli spordiala on jaotatud eraldi lehekülgedele, kust näeb vastava ala harrastamise võimalusi - lühikirjeldus iga koha kohta, hinnad, galerii ja võimalus jõuda õigesse kohta, kus broneerida endale aega või saada lisainfot.
-# Tiimiliikmed: Siim Langel, Danver Hans Värv ja Markus Herman Tiik. 
+
+# Tiimiliikmed: 
+* Siim Langel
+* Danver Hans Värv
+* Markus Herman Tiik 
 
 # Tiimisisene tööjaotus:
 * Siim - tegi lehe baasi, javascripti, hoolitses tekkinud probleemide parandamise eest
