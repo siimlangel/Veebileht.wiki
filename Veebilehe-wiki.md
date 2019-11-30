@@ -15,4 +15,5 @@ Veebilehe eesmärgiks on informeerida lehe kasutajat sellest, kus saab Tartus m�
 # Raskused ja õppetunnid
 Suurim raskus oli veebilehe algse idee väljamõtlemine. Tänu ühisele brainstormingule mõtlesime idee välja ja tehniline pool sujus ilusti. Õppisime javascripti tegemist, tõsiselt giti kasutamist, efektiivset meeskonnatööd ja CSS-is viisaka välimusega lehe tegemist.
 
-REPO : https://github.com/siimlangel/Veebileht
+#REPO 
+https://github.com/siimlangel/Veebileht
